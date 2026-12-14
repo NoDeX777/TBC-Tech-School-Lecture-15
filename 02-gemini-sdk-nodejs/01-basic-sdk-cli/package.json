@@ -1,0 +1,14 @@
+{
+  "name": "gemini-basic-sdk-cli",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "hello": "node 01-hello-gemini.js",
+    "config": "node 02-generation-config.js",
+    "errors": "node 03-error-handling.js"
+  },
+  "dependencies": {
+    "@google/genai": "^3.9.0",
+    "dotenv": "^16.4.7"
+  }
+}
